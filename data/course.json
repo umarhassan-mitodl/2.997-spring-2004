@@ -1,0 +1,61 @@
+{
+  "term": "Spring",
+  "year": "2004",
+  "level": [
+    "Graduate"
+  ],
+  "topics": [
+    [
+      "Engineering",
+      "Systems Engineering",
+      "Systems Optimization"
+    ],
+    [
+      "Engineering",
+      "Systems Engineering",
+      "Computational Modeling and Simulation"
+    ],
+    [
+      "Engineering",
+      "Computer Science",
+      "Algorithms and Data Structures"
+    ],
+    [
+      "Social Science",
+      "Game Theory"
+    ]
+  ],
+  "legacy_uid": "87a58811-1fa3-6464-10b3-56e91daa7b25",
+  "instructors": {
+    "content": [
+      "0dcc9468-c29d-1a47-f0ed-c1732ef10d5c"
+    ],
+    "website": "ocw-www"
+  },
+  "course_image": {
+    "content": "efa3a053-3718-8bb5-a720-2f87fe6fcf79",
+    "website": "2-997-decision-making-in-large-scale-systems-spring-2004"
+  },
+  "course_title": "Decision Making in Large Scale Systems",
+  "hide_download": true,
+  "course_description": "This course is an introduction to the theory and application of large-scale dynamic programming. Topics include Markov decision processes, dynamic programming algorithms, simulation-based algorithms, theory and algorithms for value function approximation, and policy search methods. The course examines games and applications in areas such as dynamic resource allocation, finance and queueing networks.\n",
+  "department_numbers": [
+    "2"
+  ],
+  "extra_course_numbers": "",
+  "primary_course_number": "2.997",
+  "course_image_thumbnail": {
+    "content": "123933f4-941a-5bf7-28ea-f993686c738a",
+    "website": "2-997-decision-making-in-large-scale-systems-spring-2004"
+  },
+  "hide_download_original": null,
+  "learning_resource_types": [
+    "Lecture Notes",
+    "Projects with Examples",
+    "Problem Sets"
+  ],
+  "site_uid": "827704e9-5fe2-4d3a-a48d-f335960eb914",
+  "site_short_id": "2.997-spring-2004",
+  "site_url_path": "courses/2-997-decision-making-in-large-scale-systems-spring-2004",
+  "title": "Course Metadata"
+}
